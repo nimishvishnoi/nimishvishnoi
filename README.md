@@ -1,7 +1,7 @@
 <!-- Header Section -->
 <div align="center">
   <h1>Hi 👋, I'm Nimish Vishnoi</h1>
-  <p>🌍 Adventurer | 💻 Software Engineer | 🚀 Tech Enthusiast | 🇮🇳 India | ♐️ Sagittarius</p>
+  <p>Staff Engineer at Nagarro | Full-stack engineering: C#/.NET, React & AWS</p>
   <p>Let’s build something amazing together! 🤝</p>
   
   <a href="https://nimishvishnoi.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-brightgreen" alt="Portfolio"/></a>
@@ -13,7 +13,7 @@
 
 ### 👨‍💻 About Me
 
-I'm a passionate **Software Engineer** with over **6.5 years** of industry experience, focused on creating scalable, efficient, and intuitive applications. My work spans across **.NET**, **JavaScript**, **React**, **Python**, and more. I enjoy exploring tech solutions, solving problems, and continuously improving.
+I’m a **Staff Engineer at Nagarro** with **8+ years** of experience building full-stack applications with **C#/.NET, React and AWS**. My work spans REST APIs, frontend development, database design, CI/CD and production reliability. I guide technical decisions, review code and help teams deliver and operate reliable software.
 
 ---
 
@@ -29,10 +29,10 @@ I'm a passionate **Software Engineer** with over **6.5 years** of industry exper
 - MongoDB, SQL Server, MySQL, OracleDB, Redis
 
 #### 🔧 Tools & Platforms
-- Git, GitHub, TFS, Azure DevOps, TeamCity
+- Git, GitHub, TFS, Azure DevOps, Azure Pipelines, TeamCity
 
 #### ☁️ Cloud & DevOps
-- AWS, Azure, Firebase, Terraform
+- AWS, Azure, Firebase, CI/CD, site reliability engineering
 
 #### 🧱 Frameworks
 - .NET Framework, .NET Core, ASP.NET MVC, Web API
@@ -49,11 +49,16 @@ Hindustan College of Science & Technology, Mathura, India
 
 ### 💼 Professional Experience
 
+#### 🧑‍💼 Staff Engineer  
+**Nagarro** — *Jul 2025 – Present* | Noida, IN  
+- Guide architecture and engineering delivery for enterprise web applications.  
+- Mentor engineers through design discussions and code reviews.
+
 #### 🧑‍💼 Associate Staff Engineer  
-**Nagarro** — *Oct 2023 – Present* | Noida, IN  
+**Nagarro** — *Oct 2023 – Jul 2025* | Noida, IN  
 *Technologies: .NET, React, Oracle DB*  
-- Leading development and architectural design for enterprise web apps  
-- Collaborating with cross-functional teams for agile delivery
+- Led development and architectural design for enterprise web apps  
+- Collaborated with cross-functional teams for agile delivery
 
 #### 👨‍💻 Senior Engineer  
 **Nagarro** — *Nov 2021 – Oct 2023*  
