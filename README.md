@@ -1,120 +1,88 @@
-<!-- Header Section -->
-<div align="center">
-  <h1>Hi 👋, I'm Nimish Vishnoi</h1>
-  <p>Staff Engineer at Nagarro | Full-stack engineering: C#/.NET, React & AWS</p>
-  <p>Let’s build something amazing together! 🤝</p>
-  
-  <a href="https://nimishvishnoi.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-brightgreen" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/nimishvishnoi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/nimishvishnoi"><img src="https://img.shields.io/badge/Instagram-Follow-ff69b4" alt="Instagram"/></a>
-</div>
+<h1 align="center">Nimish Vishnoi</h1>
+<p align="center"><strong>Staff Engineer at Nagarro · Full-Stack & Cloud Engineering</strong></p>
+<p align="center">C# / .NET · Distributed Systems · React · AWS · MBA (in progress)</p>
+<p align="center">
+  <a href="https://nimishvishnoi.github.io">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/nimishvishnoi">LinkedIn</a> ·
+  <a href="mailto:nimish.vishnoi@rocketmail.com">Email</a>
+</p>
 
 ---
 
-### 👨‍💻 About Me
+## About me
 
-I’m a **Staff Engineer at Nagarro** with **8+ years** of experience building full-stack applications with **C#/.NET, React and AWS**. My work spans REST APIs, frontend development, database design, CI/CD and production reliability. I guide technical decisions, review code and help teams deliver and operate reliable software.
+I'm a Staff Engineer at Nagarro, based in Noida, India, with **8+ years of professional software engineering experience**. I design, build and operate enterprise applications, combining hands-on backend and full-stack development with technical leadership.
 
----
+My work covers the full software delivery lifecycle: architecture, API and database design, implementation, testing, cloud deployment and production reliability. I also guide technical decisions, review code, mentor engineers and collaborate with stakeholders to deliver maintainable software.
 
-### 🛠️ Tech Stack
+Alongside engineering, I'm pursuing an MBA at Manipal University Jaipur with a focus on Analytics and Data Science, strengthening my understanding of business strategy, data-driven decisions and technology management.
 
-#### 💻 Programming Languages
-- JavaScript, Python, C#, C, Java, SQL
+## Engineering focus
 
-#### 🌐 Web & Frontend
-- HTML, CSS, jQuery, React.js, Angular, Bootstrap, API Integration
+- **Backend & architecture:** Service design, REST APIs, microservices, distributed systems, design patterns, SOLID principles and application security.
+- **Cloud & platform engineering:** AWS infrastructure, containerized deployments, infrastructure as code, CI/CD, observability and production support.
+- **Full-stack development:** React applications, TypeScript, reusable web components and API integration.
+- **Technical leadership:** Architecture and design discussions, code reviews, mentoring, cross-functional collaboration and engineering delivery.
 
-#### 🗄️ Databases
-- MongoDB, SQL Server, MySQL, OracleDB, Redis
+## Technology stack
 
-#### 🔧 Tools & Platforms
-- Git, GitHub, TFS, Azure DevOps, Azure Pipelines, TeamCity
+| Area | Technologies |
+| --- | --- |
+| Backend | C#, .NET, ASP.NET Core, ASP.NET MVC, Web API, Entity Framework, Dapper, NHibernate, LINQ |
+| Frontend | React, TypeScript, JavaScript, Redux, HTML, CSS, Stencil, Lit, Angular |
+| Data & messaging | SQL Server, PostgreSQL, Redis, RabbitMQ; experience with MongoDB and Oracle |
+| Cloud & infrastructure | AWS (EC2, ECS Fargate, Lambda, RDS, S3, ALB, Route 53, IAM, CloudWatch), Docker, Terraform, Azure, Firebase |
+| DevOps & quality | Git, GitHub Actions, Azure Pipelines, TeamCity, Jenkins, unit and integration testing, Splunk, CI/CD |
+| API security | OAuth 2.0, JWT |
+| Analytics & data science | Python; ongoing studies in analytics and machine learning |
 
-#### ☁️ Cloud & DevOps
-- AWS, Azure, Firebase, CI/CD, site reliability engineering
+## Professional experience
 
-#### 🧱 Frameworks
-- .NET Framework, .NET Core, ASP.NET MVC, Web API
+**Nagarro** · November 2021 – Present
 
----
+- **Staff Engineer** · July 2025 – Present — Guide architecture and technical decisions, lead implementation across .NET, React and AWS, mentor engineers and support reliable product delivery.
+- **Associate Staff Engineer** · October 2023 – July 2025 — Built backend services and React applications; contributed to CI/CD, technical reviews and business-critical enhancements.
+- **Senior Engineer** · November 2021 – October 2023 — Developed enterprise web features and contributed to application performance, usability and production releases.
 
-### 🎓 Education
+**Contata Solutions** · January 2020 – November 2021  
+Junior System Analyst — Developed .NET features and business workflows for enterprise oil and gas logistics software; led an Angular proof of concept.
 
-**B.Tech in Computer Science & Engineering**  
-*2014 - 2018*  
-Hindustan College of Science & Technology, Mathura, India
+**Wildnet Technologies** · 2018 – 2019  
+Junior Software Engineer — Built full-stack features for e-commerce, automotive and marketing applications, working with .NET, SQL Server, JavaScript and cloud services.
 
----
+## Featured repositories
 
-### 💼 Professional Experience
+| Project | What it demonstrates |
+| --- | --- |
+| [Personal portfolio](https://github.com/nimishvishnoi/nimishvishnoi.github.io) · [Live site](https://nimishvishnoi.github.io) | A modern React/TypeScript application with Firebase, GitHub Pages deployment and a Cloudflare Workers AI portfolio assistant. |
+| [Blogging API](https://github.com/nimishvishnoi/BloggingAPI) | An earlier C# and ASP.NET Web API project with a SQL database setup script. |
+| [College Fest](https://github.com/nimishvishnoi/CollegeFest) | An early web application for college event registration, schedules and event information. |
 
-#### 🧑‍💼 Staff Engineer  
-**Nagarro** — *Jul 2025 – Present* | Noida, IN  
-- Guide architecture and engineering delivery for enterprise web applications.  
-- Mentor engineers through design discussions and code reviews.
+## Selected professional projects
 
-#### 🧑‍💼 Associate Staff Engineer  
-**Nagarro** — *Oct 2023 – Jul 2025* | Noida, IN  
-*Technologies: .NET, React, Oracle DB*  
-- Led development and architectural design for enterprise web apps  
-- Collaborated with cross-functional teams for agile delivery
+- **ESI Synthesis:** Enterprise order-to-cash and logistics workflows for the oil and gas sector.
+- **Automotive applications:** Vehicle inventory, catalog and pricing workflows.
+- **Customer engagement and promotional platforms:** Business inquiries, digital marketing and flyer management.
 
-#### 👨‍💻 Senior Engineer  
-**Nagarro** — *Nov 2021 – Oct 2023*  
-*Technologies: C#, React, AWS*  
-- Built scalable services and improved frontend performance  
-- Led AWS integrations and API enhancements
+Explore additional project details and my career history on my [portfolio](https://nimishvishnoi.github.io).
 
-#### 🖥️ Junior System Analyst  
-**Contata Solutions** — *Jan 2020 – Nov 2021*  
-- Developed and maintained the **ESI Synthesis** logistics app  
-- Owned feature development, deployments, and client interactions
+## Education & achievements
 
-#### 💻 Junior Software Engineer  
-**Wildnet Technologies** — *Aug 2018 – Nov 2019*  
-- Delivered full-stack web apps for marketing and automotive clients  
-- Worked on .NET MVC, SQL Server, and frontend UX improvements
+- **MBA (in progress)** — Manipal University Jaipur; Analytics and Data Science.
+- **B.Tech, Computer Science & Engineering** — Hindustan College of Science & Technology, 2014–2018.
+- **Smart India Hackathon 2017** — Runner-up.
+- **Gyan Jyoti Fest 2017** — Technical and web coordinator.
 
----
+## Currently exploring
 
-### 🚀 Projects
-
-#### 🔄 ESI Synthesis (2020–21)
-- **Tech**: ASP.NET, C#, SQL Server, JavaScript  
-- **Role**: End-to-end development for oil & gas logistics  
-- Features: Order management, invoicing, reporting
-
-#### 🚗 Corporate Car Stores (2019)
-- **Tech**: ASP.NET MVC, JavaScript, jQuery, SQL Server  
-- Developed a B2B portal to manage inventory and pricing of luxury cars
-
-#### 📣 Flyer Application (2018–19)
-- **Tech**: ASP.NET MVC, jQuery, SQL Server  
-- Helped retailers publish and update weekly promotional flyers
-
-#### 📊 Digital Marketing Services (2019)
-- **Tech**: ASP.NET MVC, ReactJS, Firebase, SQL Server  
-- Web platform for customer engagement and business branding
-
-#### 📱 MAC Verification App (2017)
-- **Tech**: Android, PHP, MySQL  
-- Mobile app to control device-level access via MAC address validation
-
-#### 🧠 Anomaly Detection in Data Centers (2017)
-- **Tech**: Python, Machine Learning  
-- Final year project to detect anomalies using supervised ML techniques
+- Cloud-native architecture, distributed systems and engineering reliability.
+- Agentic AI, AI-assisted software engineering and practical applications of machine learning.
+- Business analytics, technology strategy and technical leadership.
 
 ---
 
-### 📫 Connect with Me
-
-📧 Email: [nimish.vishnoi@rocketmail.com](mailto:nimish.vishnoi@rocketmail.com)  
-🌐 Portfolio: [nimishvishnoi.github.io](https://nimishvishnoi.github.io)  
-🔗 LinkedIn: [linkedin.com/in/nimishvishnoi](https://www.linkedin.com/in/nimishvishnoi)
-
----
-
-### ⚡ Fun Fact
-
-I’m a Sagittarius who believes in lifelong learning, always curious, and love exploring how technology can make life better.
+<p align="center">
+  <a href="https://nimishvishnoi.github.io">View portfolio</a> ·
+  <a href="https://www.linkedin.com/in/nimishvishnoi">Connect on LinkedIn</a> ·
+  <a href="https://github.com/nimishvishnoi?tab=repositories">Explore repositories</a>
+</p>
