@@ -20,7 +20,7 @@ Alongside engineering, I'm pursuing an MBA at Manipal University Jaipur with a f
 ## Engineering focus
 
 - **Backend & architecture:** Service design, REST APIs, microservices, distributed systems, design patterns, SOLID principles and application security.
-- **Cloud & platform engineering:** AWS infrastructure, containerized deployments, infrastructure as code, CI/CD, observability and production support.
+- **Cloud & platform engineering:** AWS infrastructure, containerized deployments, CI/CD, observability and production support.
 - **Full-stack development:** React applications, TypeScript, reusable web components and API integration.
 - **Technical leadership:** Architecture and design discussions, code reviews, mentoring, cross-functional collaboration and engineering delivery.
 
@@ -31,8 +31,8 @@ Alongside engineering, I'm pursuing an MBA at Manipal University Jaipur with a f
 | Backend | C#, .NET, ASP.NET Core, ASP.NET MVC, Web API, Entity Framework, Dapper, NHibernate, LINQ |
 | Frontend | React, TypeScript, JavaScript, Redux, HTML, CSS, Stencil, Lit, Angular |
 | Data & messaging | SQL Server, PostgreSQL, Redis, RabbitMQ; experience with MongoDB and Oracle |
-| Cloud & infrastructure | AWS (EC2, ECS Fargate, Lambda, RDS, S3, ALB, Route 53, IAM, CloudWatch), Docker, Terraform, Azure, Firebase |
-| DevOps & quality | Git, GitHub Actions, Azure Pipelines, TeamCity, Jenkins, unit and integration testing, Splunk, CI/CD |
+| Cloud & infrastructure | AWS (EC2, ECS Fargate, Lambda, RDS, S3, ALB, Route 53, IAM, CloudWatch), Docker, Azure, Firebase |
+| DevOps & quality | Git, Azure Pipelines, TeamCity, Jenkins, unit and integration testing, Splunk, CI/CD |
 | API security | OAuth 2.0, JWT |
 | Analytics & data science | Python; ongoing studies in analytics and machine learning |
 
