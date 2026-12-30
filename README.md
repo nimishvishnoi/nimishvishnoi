@@ -56,7 +56,7 @@ Junior Software Engineer — Built full-stack features for e-commerce, automotiv
 | --- | --- |
 | [Personal portfolio](https://github.com/nimishvishnoi/nimishvishnoi.github.io) · [Live site](https://nimishvishnoi.github.io) | A modern React/TypeScript application with Firebase, GitHub Pages deployment and a Cloudflare Workers AI portfolio assistant. |
 | [Blogging API](https://github.com/nimishvishnoi/BloggingAPI) | An earlier C# and ASP.NET Web API project with a SQL database setup script. |
-| [College Fest](https://github.com/nimishvishnoi/CollegeFest) | An early web application for college event registration, schedules and event information. |
+| College Fest (private source) | An early web application for college event registration, schedules and event information. |
 
 ## Selected professional projects
 
